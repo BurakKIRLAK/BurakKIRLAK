@@ -2,7 +2,7 @@
 
 <sub>HELLO, I AM</sub>
 
-# BURAK AHMET HAN KIRLAK
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=34&amp;duration=1&amp;repeat=false&amp;color=FFFFFF&amp;vCenter=true&amp;center=true&amp;width=700&amp;height=60&amp;lines=BURAK+AHMET+HAN+KIRLAK" /><img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=34&amp;duration=1&amp;repeat=false&amp;color=111111&amp;vCenter=true&amp;center=true&amp;width=700&amp;height=60&amp;lines=BURAK+AHMET+HAN+KIRLAK" alt="BURAK AHMET HAN KIRLAK" /></picture>
 
 **Software Engineering student. I build things that work.**
 
@@ -12,7 +12,7 @@
 
 ---
 
-## ABOUT ME
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=24&amp;duration=1&amp;repeat=false&amp;color=FFFFFF&amp;vCenter=true&amp;center=false&amp;width=500&amp;height=40&amp;lines=ABOUT+ME" /><img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=24&amp;duration=1&amp;repeat=false&amp;color=111111&amp;vCenter=true&amp;center=false&amp;width=500&amp;height=40&amp;lines=ABOUT+ME" alt="ABOUT ME" /></picture>
 
 **I am a second-year Software Engineering student at Istanbul Atlas University. I build working software instead of waiting to "feel ready".**
 
@@ -20,7 +20,7 @@ I use AI tools to prototype quickly, but I don't treat their output as finished 
 
 ---
 
-## PROJECTS
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=24&amp;duration=1&amp;repeat=false&amp;color=FFFFFF&amp;vCenter=true&amp;center=false&amp;width=500&amp;height=40&amp;lines=PROJECTS" /><img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=24&amp;duration=1&amp;repeat=false&amp;color=111111&amp;vCenter=true&amp;center=false&amp;width=500&amp;height=40&amp;lines=PROJECTS" alt="PROJECTS" /></picture>
 
 <table>
 <tr>
@@ -51,7 +51,7 @@ I use AI tools to prototype quickly, but I don't treat their output as finished 
 
 ---
 
-## TOOLS
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=24&amp;duration=1&amp;repeat=false&amp;color=FFFFFF&amp;vCenter=true&amp;center=false&amp;width=500&amp;height=40&amp;lines=TOOLS" /><img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=24&amp;duration=1&amp;repeat=false&amp;color=111111&amp;vCenter=true&amp;center=false&amp;width=500&amp;height=40&amp;lines=TOOLS" alt="TOOLS" /></picture>
 
 <table align="center">
 <tr>
@@ -72,7 +72,7 @@ I use AI tools to prototype quickly, but I don't treat their output as finished 
 
 ---
 
-## ACADEMIC BACKGROUND
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=24&amp;duration=1&amp;repeat=false&amp;color=FFFFFF&amp;vCenter=true&amp;center=false&amp;width=500&amp;height=40&amp;lines=ACADEMIC+BACKGROUND" /><img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=24&amp;duration=1&amp;repeat=false&amp;color=111111&amp;vCenter=true&amp;center=false&amp;width=500&amp;height=40&amp;lines=ACADEMIC+BACKGROUND" alt="ACADEMIC BACKGROUND" /></picture>
 
 ### Istanbul Atlas University
 **B.Sc. Software Engineering** · 2025–2029 · GPA 3.17 / 4
@@ -94,7 +94,7 @@ I use AI tools to prototype quickly, but I don't treat their output as finished 
 
 ---
 
-## GET IN TOUCH
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=24&amp;duration=1&amp;repeat=false&amp;color=FFFFFF&amp;vCenter=true&amp;center=false&amp;width=500&amp;height=40&amp;lines=GET+IN+TOUCH" /><img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&amp;size=24&amp;duration=1&amp;repeat=false&amp;color=111111&amp;vCenter=true&amp;center=false&amp;width=500&amp;height=40&amp;lines=GET+IN+TOUCH" alt="GET IN TOUCH" /></picture>
 
 <div align="center">
 
