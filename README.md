@@ -1,42 +1,46 @@
-<img src="./assets/hero.svg" width="100%" alt="Hello, I am Burak Ahmet Han Kirlak, Software Engineering student" />
+### Hi, I'm Burak Kırlak 👋
 
-<img src="./assets/h-about.svg" width="100%" alt="ABOUT ME" />
+I am a 2nd-year **Software Engineering** student at **Istanbul Atlas University**.
 
-<img src="./assets/about.svg" width="100%" alt="Second-year Software Engineering student at Istanbul Atlas University. I build working software instead of waiting to feel ready. I use AI tools to prototype quickly, but I do not treat their output as finished work." />
+I am currently focused on learning, experimenting, and building projects around artificial intelligence. Rather than claiming to know everything, I use this space to document my learning journey, share open-source experiments, and improve my engineering fundamentals.
 
-<img src="./assets/h-projects.svg" width="100%" alt="PROJECTS" />
+---
 
-<p align="center">
-  <a href="https://dokushoka.burakkirlak.info"><img src="./assets/p-dokushoka.svg" width="49%" alt="Dokushoka: AI-powered education coaching and student tracking dashboard. (DONE)" /></a>
-  <!-- Pusula link: wrap the next image in <a href="https://YOUR-LINK"> ... </a> -->
-  <img src="./assets/p-pusula.svg" width="49%" alt="Pusula: Study and lesson planning for students. (DONE)" />
-</p>
-<p align="center">
-  <img src="./assets/p-chefai.svg" width="49%" alt="ChefAI: Our own model recognizes a dish from a photo, generates a recipe and warns about allergens. (DONE)" />
-  <img src="./assets/p-skills.svg" width="49%" alt="Desktop Skill Manager: A local desktop app for storing and organizing agent skills. (IN PROGRESS)" />
-</p>
+### Focus Areas
 
-<img src="./assets/h-tools.svg" width="100%" alt="TOOLS" />
+* **Artificial Intelligence & Machine Learning:** Exploring core ML concepts, model workflows, and practical implementations.
+* **AI Agents:** Building and experimenting with agentic workflows using tools and ecosystems like **Antigravity**, **Claude**, and **Hermes**.
+* **RAG (Retrieval-Augmented Generation):** Working on data retrieval pipelines, embeddings, and connecting LLMs with external knowledge bases.
 
-<img src="./assets/tools.svg" width="100%" alt="Java, C, Python, JavaScript, TypeScript, React, Next.js, Git, Docker, n8n" />
+---
 
-<img src="./assets/h-academic.svg" width="100%" alt="ACADEMIC BACKGROUND" />
+### Tools & Technologies
 
-<img src="./assets/academic.svg" width="100%" alt="Istanbul Atlas University, B.Sc. Software Engineering 2025-2029, GPA 3.17/4. Turkish native, English B2, Japanese N4" />
+**Core**
 
-<details>
-<summary>🎌 <b>A small surprise</b></summary>
-<br>
+![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-181717?style=flat-square&logo=linux&logoColor=white)
 
-> **七転び八起き** (*nana korobi ya oki*)
-> Fall seven times, stand up eight. Also a fairly accurate description of debugging.
+**AI & Agents**
 
-</details>
+![Claude](https://img.shields.io/badge/Claude-181717?style=flat-square&logo=anthropic&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-181717?style=flat-square)
+![Hermes](https://img.shields.io/badge/Hermes-181717?style=flat-square)
+![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-181717?style=flat-square)
 
-<img src="./assets/h-contact.svg" width="100%" alt="GET IN TOUCH" />
+**Exploring**
 
-<p align="center">
-  <a href="https://burakkirlak.info/"><img src="./assets/c-web.svg" width="32%" alt="WEBSITE: burakkirlak.info" /></a>
-  <a href="https://www.linkedin.com/in/burak-kirlak-6a8022372/"><img src="./assets/c-linkedin.svg" width="32%" alt="LINKEDIN: Burak Kirlak" /></a>
-  <a href="mailto:burakhankirlak@gmail.com"><img src="./assets/c-mail.svg" width="32%" alt="EMAIL: burakhankirlak" /></a>
-</p>
+![Vector Databases](https://img.shields.io/badge/Vector_Databases-181717?style=flat-square)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-181717?style=flat-square)
+![Backend Basics](https://img.shields.io/badge/Backend_Basics-181717?style=flat-square)
+
+---
+
+### Connect
+
+Feel free to reach out if you want to discuss AI agents, share resources, or collaborate on student projects.
+
+[![Website](https://img.shields.io/badge/burakkirlak.info-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://burakkirlak.info)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/burak-kirlak/)
+[![Email](https://img.shields.io/badge/Gmail-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:burakhankirlak77@gmail.com)
