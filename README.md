@@ -16,8 +16,8 @@ I am currently focused on learning, experimenting, and building projects around 
   A self-hosted web application (PWA) designed for middle school and high school students (LGS / YKS). Students can either plan their own study schedules independently or collaborate with professional coaches, parents, or teachers. Includes weekly planning, Pomodoro study tracking, spaced-repetition reminders, exam analytics, and a digital question box.  
   *Built with Node.js, Express, SQLite, and Vanilla JS.*
 
-* **[ChefAI](https://chefai.burakkirlak.dev/)** ([Repository](https://github.com/BurakKIRLAK/ChefAI-Project)) — *AI-Powered Culinary Assistant*  
-  An AI-driven web application designed to assist with recipe generation and cooking workflows. *(Update this description with specific features or tech stack if needed.)*
+* **[ChefAI](https://chefai.burakkirlak.dev/)** ([Repository](https://github.com/BurakKIRLAK/ChefAI-Project)) — *End-to-End MLOps Food Recognition & Allergen Warning System*  
+  A computer vision and MLOps project that classifies 30 Turkish dishes from uploaded images and flags potential user-defined allergens. Covers the full lifecycle from data versioning (DVC) and experiment tracking (MLflow, Optuna) to GradCAM explainability, offline CPU serving via FastAPI, and live monitoring with Prometheus & Grafana. Built with PyTorch (timm / EfficientNetV2-B0 — 88.57% test accuracy, ~23 ms CPU latency), FastAPI, Docker, MLflow, DVC, Prometheus, and Grafana.
 
 ### Tools & Technologies
 
