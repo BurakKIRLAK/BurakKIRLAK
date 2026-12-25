@@ -1,4 +1,4 @@
-### Hi, I'm Burak Kırlak 👋
+### Hi, I'm Burak 👋
 
 I am a 2nd-year **Software Engineering** student at **Istanbul Atlas University**.
 
